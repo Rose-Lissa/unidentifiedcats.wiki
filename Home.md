@@ -1,8 +1,8 @@
 # **Unidentified Cats**
 
-![image](https://github.com/Rose-Lissa/unidentifiedcats/assets/91563540/a3178446-5382-4c05-9719-4778c0ac984a)
+![image](https://github.com/Rose-Lissa/unidentifiedcats/assets/91563540/6a9dbf98-6c9c-4ae5-ba7b-e523dddbb6cf)
 
-## About
+## About chat
 Общий чат для незнакомцев, можно пообщаться на любую тему! Все пользователи могут видеть все сообщения. Все любят котиков.
 
 ## **Technology stack**
