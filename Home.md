@@ -22,7 +22,7 @@ Vue.js
 
 ## **UseCase**
 
-![image](https://github.com/Rose-Lissa/unidentifiedcats/assets/91563540/3a7fdf87-1042-426f-a35a-eb8a53e7d0cf)
+![image](https://github.com/Rose-Lissa/unidentifiedcats/assets/91563540/d83bc6e8-af84-482b-a688-1c7db075b1bc)
 
 ## **GUI**
 [Figma link](https://www.figma.com/file/ezC9N9pPeEeBxnhlaoPYdQ/UC-(%D0%A3%D0%9F%D0%9F%D0%A0%D0%9F%D0%9E)?node-id=27%3A14&t=hSPJ7qznkYDP2GVJ-1)
